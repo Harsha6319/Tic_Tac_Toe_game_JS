@@ -1,0 +1,36 @@
+body{
+    background: linear-gradient(to right top, #0ac9ea, #1a4f8d);
+    background: linear-gradient(to right top, #00C4CC, #430B58);
+    width: 100vw;
+}
+.heading{
+    transition: all 1s linear;
+}
+.heading:hover{
+    transform: translateY(-3px);
+}
+.container{
+    background: rgba(255, 255, 255, 0.25);
+}
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    background-color: white;
+    border-radius: 10px;
+    font-size: 8vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-weight: 700;
+    cursor: pointer;
+}
+#reset-btn{
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    background: rgba(255, 255, 255, 0.25);
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}

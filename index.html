@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="game.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Tic-Tac-Toe</title>
+</head>
+<body class="m-0 p-0">
+    <main class="my-5 text-center flex flex-col justify-center items-center gap-10">
+        <h1 class="heading text-white text-5xl font-Sans font-serif" id="heading">TIC-TAC-TOE</h1>
+        <div class="winnerMessage hide">
+            <h1 class="winnerMessage_heading text-white text-3xl font-Sans font-serif"></h1>
+        </div>
+        <div class="container h-[70vh] w-[70vw] flex justify-center items-center rounded-xl" id="container">
+            <div class="game h-[60vmin] w-[60vmin] flex flex-wrap justify-center items-center gap-2" id="game">
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+            </div>
+        </div>
+        <button id="reset-btn">Reset Game</button>
+    </main>
+    <script src="game.js"></script>
+</body>
+</html>
